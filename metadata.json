@@ -1,0 +1,6 @@
+{
+  "name": "Keerthi - Cinematic Birthday Tribute",
+  "description": "A luxury cinematic birthday tribute film with an animated envelope invitation, photo storytelling, golden particle visuals, synchronized music, and 1080p video export for Keerthi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
